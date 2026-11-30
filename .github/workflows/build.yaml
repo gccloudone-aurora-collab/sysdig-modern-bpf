@@ -21,7 +21,7 @@ jobs:
       - name: Build metadata
         id: metadata
         run: echo "epoch=$(git show -s --format=%ct HEAD)" >> "$GITHUB_OUTPUT"
-      - uses: chainguard-dev/actions/melange-build@3e8a2a226fad9e1ecbf2d359b8a7697554a4ac6d # v1.5.10
+      - uses: chainguard-dev/actions/melange-build@c66754a60e304cf975e46082140547262fbe76f4 # v1.8.4
         with:
           sign-with-temporary-key: true
           signing-key-path: melange.rsa
